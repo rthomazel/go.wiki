@@ -5,7 +5,7 @@ Documentation should go into the wiki.
 
 ## Installing
 
-to install any package
-```go
+To install any package
+```bash
 go get github.com/tcodes0/go
 ```
